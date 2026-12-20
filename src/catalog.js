@@ -3,7 +3,7 @@ const LEGACY_MISSING_FACT = '未找到可靠公开资料';
 
 export const COMPARISON_FIELDS = [
   { key: 'history_zh_hant', label: '歷史沿革' },
-  { key: 'source_temp_c', label: '泉源温度' },
+  { key: 'source_temp_c', label: '泉源溫度' },
   { key: 'water_quality', label: '泉質' },
   { key: 'key_components', label: '主要成分' },
   { key: 'ph', label: 'pH' },
@@ -11,7 +11,7 @@ export const COMPARISON_FIELDS = [
   { key: 'bathing_experience', label: '入浴體驗' },
   { key: 'landscape_setting', label: '環境景觀' },
   { key: 'access', label: '交通可達性' },
-  { key: 'local_culture', label: '温泉街與文化' },
+  { key: 'local_culture', label: '溫泉街與文化' },
   { key: 'day_use_facilities', label: '日歸入浴' },
   { key: 'admission_fee', label: '入浴費用' },
   { key: 'passes', label: '多處入浴套票' }
@@ -33,7 +33,7 @@ export function validateCatalog(prefectures, expectedCount = 47) {
     if (!/^\d{2}$/.test(code ?? '') || codes.has(code)) issues.push(`都道府縣代碼缺失或重複：${code ?? '空值'}`);
     codes.add(code);
     if (!Array.isArray(prefecture.onsen_areas) || prefecture.onsen_areas.length === 0) {
-      issues.push(`${prefecture.prefecture_zh_hant || code}沒有代表温泉地`);
+      issues.push(`${prefecture.prefecture_zh_hant || code}沒有代表溫泉地`);
       continue;
     }
     for (const area of prefecture.onsen_areas) {
@@ -95,7 +95,7 @@ export function flattenCatalog(prefectures = []) {
 const normalizeSearch = (value) => value.normalize('NFKC').toLocaleLowerCase().replace(/溫/g, '温').replace(/群/g, '羣');
 
 // shortcut: 現有名次放在記錄開頭；增加其他格式時改用結構化名次欄位。
-export const hasPublishedRanking = (claim) => /^(?:全國|[\p{Script=Han}・]+温泉(?:類別)?)?第\s*\d+\s*(?:[名位]|(?=[；，,]|$))/u.test(claim.rank_or_score || '');
+export const hasPublishedRanking = (claim) => /^(?:全國|[\p{Script=Han}・]+(?:温泉|溫泉)(?:類別)?)?第\s*\d+\s*(?:[名位]|(?=[；，,]|$))/u.test(claim.rank_or_score || '');
 
 export function filterAreas(areas, { query = '', prefecture = '', rankedOnly = false } = {}) {
   const needle = normalizeSearch(query.trim());

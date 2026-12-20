@@ -9,13 +9,31 @@ const baths = JSON.parse(readFileSync(new URL('../data/public-baths.json', impor
 test('public website and representative data are in Hong Kong traditional Chinese', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
   assert.match(html, /<html lang="zh-Hant-HK">/);
-  assert.match(html, /日本温泉圖鑑/);
+  assert.match(html, /日本溫泉圖鑑/);
+  assert.match(html, /免費足湯/);
+  assert.match(html, /47 個都道府縣/);
+  assert.match(html, /開始探索/);
+  assert.doesNotMatch(html, /温泉|户外|来自|试着|都道府県/);
   assert.match(html, /かけ湯/);
   assert.match(html, /湯けむりの旅/);
   assert.equal(catalog.find((pref) => pref.prefecture_code === '44').prefecture_zh_hant, '大分縣');
   assert.equal(catalog.find((pref) => pref.prefecture_code === '03').prefecture_zh_hant, '岩手縣');
   assert.match(catalog.find((pref) => pref.prefecture_code === '03').onsen_areas[0].name_zh_hant, /^花卷/);
   assert.equal(baths.free_spots.find((bath) => bath.id === 'yufuin-hinoshin-footbath').name_zh_hans, '日乃新足湯');
+});
+
+test('Chinese display copy in the onsen and footbath data uses Hong Kong forms', () => {
+  const visibleCopy = catalog.flatMap((pref) => pref.onsen_areas.flatMap((area) => [
+    pref.coverage_note_zh_hant, area.name_zh_hant, area.town_or_area, area.summary_zh_hant,
+    area.history_zh_hant, area.travel_recommendation_zh_hant, area.highlights,
+    Object.values(area.characteristics ?? {}),
+    (area.ranking_claims ?? []).map(({ category, rank_or_score, sample_size_or_context }) => [category, rank_or_score, sample_size_or_context]),
+    (area.day_use_facilities ?? []).map(({ hours_and_conditions_zh_hant, hours_or_conditions, hours_and_conditions, purchase_method }) => [hours_and_conditions_zh_hant, hours_or_conditions, hours_and_conditions, purchase_method]),
+    (area.passes ?? []).map(({ validity_and_limitations, validity_and_purchase, purchase_and_conditions, purchase_method }) => [validity_and_limitations, validity_and_purchase, purchase_and_conditions, purchase_method])
+  ]).flat(Infinity).filter(Boolean)).join(' ');
+  const bathCopy = baths.free_spots.flatMap(({ name_zh_hans, onsen_zh_hans, hours_zh_hans, notes_zh_hans }) => [name_zh_hans, onsen_zh_hans, hours_zh_hans, notes_zh_hans]).join(' ');
+  assert.doesNotMatch(visibleCopy, /温泉|户外|来自|试着|全国|调查/);
+  assert.doesNotMatch(bathCopy, /温泉|户外|来自|试着|全国|调查/);
 });
 
 test('research data covers all 47 prefectures and 79 distinct representative onsen areas', () => {

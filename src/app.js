@@ -154,7 +154,7 @@ function renderCard(area) {
     const next = toggleComparison(selectedIds, area.id, 3);
     if (checkbox.checked && next.length === selectedIds.length) {
       checkbox.checked = false;
-      announce('最多選擇三個温泉地進行比較。');
+      announce('最多選擇三個溫泉地進行比較。');
       return;
     }
     selectedIds = next;
@@ -164,7 +164,7 @@ function renderCard(area) {
   chooseLabel.append(checkbox, document.createTextNode('並排比較'));
   top.appendChild(chooseLabel);
   card.appendChild(top);
-  card.appendChild(textNode('h3', '', area.name_zh_hant || area.name_ja || '温泉地'));
+  card.appendChild(textNode('h3', '', area.name_zh_hant || area.name_ja || '溫泉地'));
   if (area.name_ja) card.appendChild(textNode('div', 'area-ja', `${area.name_ja}${area.town_or_area ? ` · ${area.town_or_area}` : ''}`));
   const summary = displayText(area.summary_zh_hant || area.description_zh_hant || '尚無簡介。請參看下方有來源的特色欄位。');
   card.appendChild(textNode('p', 'area-summary', summary));
@@ -213,7 +213,7 @@ function renderCards() {
   areaGrid.replaceChildren(...visible.map(renderCard));
   emptyState.hidden = visible.length !== 0;
   const picked = prefectureFilter.selectedOptions[0]?.textContent || '';
-  $('#results-title').textContent = picked && prefectureFilter.value ? `${picked}的代表温泉地` : (searchInput.value ? `搜尋結果：${visible.length} 個温泉地` : '全部代表温泉地');
+  $('#results-title').textContent = picked && prefectureFilter.value ? `${picked}的代表溫泉地` : (searchInput.value ? `搜尋結果：${visible.length} 個溫泉地` : '全部代表溫泉地');
 }
 
 function renderPublicBath(bath) {

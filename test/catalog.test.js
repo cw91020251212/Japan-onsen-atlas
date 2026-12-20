@@ -1,18 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { COMPARISON_FIELDS, flattenCatalog, filterAreas, toggleComparison, displayFact, comparisonValue } from '../src/catalog.js';
+import { COMPARISON_FIELDS, flattenCatalog, filterAreas, toggleComparison, displayFact, comparisonValue, hasPublishedRanking } from '../src/catalog.js';
 
 const catalog = [
   {
     prefecture_code: '10', prefecture_zh_hant: '羣馬縣', prefecture_ja: '羣馬県',
     onsen_areas: [
-      { name_zh_hant: '草津温泉', name_ja: '草津温泉', summary_zh_hant: '歷史悠久的温泉街', highlights: ['湯畑'], characteristics: { source_temp_c: '約 55°C' }, ranking_claims: [{ ranking_name: '人氣温泉地', year: '2025', category: '再訪意願', rank_or_score: '第 1 位' }] }
+      { name_zh_hant: '草津溫泉', name_ja: '草津温泉', summary_zh_hant: '歷史悠久的溫泉街', highlights: ['湯畑'], characteristics: { source_temp_c: '約 55°C' }, ranking_claims: [{ ranking_name: '人氣溫泉地', year: '2025', category: '再訪意願', rank_or_score: '第 1 位' }] }
     ]
   },
   {
     prefecture_code: '14', prefecture_zh_hant: '神奈川縣', prefecture_ja: '神奈川県',
     onsen_areas: [
-      { name_zh_hant: '箱根温泉', name_ja: '箱根温泉', summary_zh_hant: '山與火山地形中的温泉區', highlights: ['多種泉質'], characteristics: { water_quality: '多種泉質' }, ranking_claims: [] }
+      { name_zh_hant: '箱根溫泉', name_ja: '箱根温泉', summary_zh_hant: '山與火山地形中的溫泉區', highlights: ['多種泉質'], characteristics: { water_quality: '多種泉質' }, ranking_claims: [] }
     ]
   }
 ];
@@ -34,29 +34,33 @@ test('all researched prefectures have meaningful regions carried to their areas'
 
 test('filterAreas searches Chinese and Japanese place names', () => {
   const areas = flattenCatalog(catalog);
-  assert.deepEqual(filterAreas(areas, { query: '箱根' }).map((item) => item.name_zh_hant), ['箱根温泉']);
-  assert.deepEqual(filterAreas(areas, { query: '草津温泉' }).map((item) => item.name_zh_hant), ['草津温泉']);
-  assert.deepEqual(filterAreas(areas, { query: '草津溫泉' }).map((item) => item.name_zh_hant), ['草津温泉']);
-  assert.deepEqual(filterAreas(areas, { query: '群馬縣' }).map((item) => item.name_zh_hant), ['草津温泉']);
+  assert.deepEqual(filterAreas(areas, { query: '箱根' }).map((item) => item.name_zh_hant), ['箱根溫泉']);
+  assert.deepEqual(filterAreas(areas, { query: '草津温泉' }).map((item) => item.name_zh_hant), ['草津溫泉']);
+  assert.deepEqual(filterAreas(areas, { query: '草津溫泉' }).map((item) => item.name_zh_hant), ['草津溫泉']);
+  assert.deepEqual(filterAreas(areas, { query: '群馬縣' }).map((item) => item.name_zh_hant), ['草津溫泉']);
 });
 
 test('filterAreas can narrow by prefecture and by published ranking', () => {
   const areas = flattenCatalog(catalog);
-  assert.deepEqual(filterAreas(areas, { prefecture: '14' }).map((item) => item.name_zh_hant), ['箱根温泉']);
-  assert.deepEqual(filterAreas(areas, { rankedOnly: true }).map((item) => item.name_zh_hant), ['草津温泉']);
+  assert.deepEqual(filterAreas(areas, { prefecture: '14' }).map((item) => item.name_zh_hant), ['箱根溫泉']);
+  assert.deepEqual(filterAreas(areas, { rankedOnly: true }).map((item) => item.name_zh_hant), ['草津溫泉']);
 });
 
 test('ranked-only excludes survey entries without a published rank', async () => {
   const { readFile } = await import('node:fs/promises');
   const data = JSON.parse(await readFile(new URL('../data/onsen.json', import.meta.url), 'utf8'));
   const names = filterAreas(flattenCatalog(data), { rankedOnly: true }).map((area) => area.name_zh_hant);
-  assert.ok(names.includes('別府温泉'));
-  assert.ok(names.includes('登別温泉'));
-  assert.ok(names.includes('定山溪温泉'));
-  assert.ok(names.includes('湯田温泉'));
-  assert.ok(names.includes('霧島神宮温泉鄉'));
-  assert.ok(!names.includes('飯坂温泉'));
-  assert.ok(!names.includes('瀨長島温泉（龍神之湯）'));
+  assert.ok(names.includes('別府溫泉'));
+  assert.ok(names.includes('登別溫泉'));
+  assert.ok(names.includes('定山溪溫泉'));
+  assert.ok(names.includes('湯田溫泉'));
+  assert.ok(names.includes('霧島神宮溫泉鄉'));
+  assert.ok(!names.includes('飯坂溫泉'));
+  assert.ok(!names.includes('瀨長島溫泉（龍神之湯）'));
+});
+
+test('published ranking detection accepts Hong Kong traditional hot-spring spelling', () => {
+  assert.equal(hasPublishedRanking({ rank_or_score: '草津溫泉第 1 位' }), true);
 });
 
 test('toggleComparison adds unique entries and respects the maximum', () => {
