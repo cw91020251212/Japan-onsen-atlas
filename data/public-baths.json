@@ -1,0 +1,175 @@
+{
+  "free_spots": [
+    {
+      "id": "jozankei-futami-ashiyu",
+      "name_ja": "四季のせせらぎ「二見の足湯」",
+      "name_zh_hans": "四季溪流·二見足湯",
+      "onsen_zh_hans": "定山溪温泉",
+      "prefecture_zh_hans": "北海道",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "09:00–21:00，全年無休。",
+      "notes_zh_hans": "定山溪觀光協會確認免費；札幌市南區定山溪温泉西4丁目，巴士“湯之町”站步行約3分鐘。毛巾自動售賣300日元，非入場費。",
+      "source_name": "定山溪觀光協會",
+      "source_url": "https://jozankei.jp/oneday/hutami-footbat/",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "noboribetsu-oyunuma-river-ashiyu",
+      "name_ja": "大湯沼川天然足湯",
+      "name_zh_hans": "大湯沼川天然足湯",
+      "onsen_zh_hans": "登別温泉",
+      "prefecture_zh_hans": "北海道",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "通常08:00–17:00；冬季步道或停車場可能關閉。",
+      "notes_zh_hans": "北海道官方觀光資料確認免費。需沿自然步道步行前往；冬季是否能到達以步道及停車場公告為準。",
+      "source_name": "北海道官方觀光 HOKKAIDO LOVE!",
+      "source_url": "https://www.visit-hokkaido.jp/spot/detail_11428.html",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "tsuchiyu-kibokko-no-yu",
+      "name_ja": "きぼっこの湯",
+      "name_zh_hans": "希望之湯足湯",
+      "onsen_zh_hans": "土湯温泉",
+      "prefecture_zh_hans": "福島縣",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "足湯開放時段未在官方資料中單獨列出。",
+      "notes_zh_hans": "福島市觀光資料確認其位於收費公浴場“中之湯”院內且可免費使用。中之湯的收費和營業時間不適用於足湯；出發前查看現場公告。",
+      "source_name": "福島市觀光資料",
+      "source_url": "https://www.f-kankou.jp/spot/33031",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "awara-ashiyu",
+      "name_ja": "あわら温泉 芦湯",
+      "name_zh_hans": "蘆原温泉蘆湯",
+      "onsen_zh_hans": "蘆原温泉",
+      "prefecture_zh_hans": "福井縣",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "觀光協會資料未列足湯開放時段。",
+      "notes_zh_hans": "位於湯之町廣場，共有5個浴槽；蘆原温泉觀光協會確認免費。到訪前查看現場公告。",
+      "source_name": "蘆原温泉觀光協會",
+      "source_url": "https://www.awara-onsen.org/sightseeing/",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "ogoto-kanko-park-ashiyu",
+      "name_ja": "おごと温泉観光公園 足湯",
+      "name_zh_hans": "雄琴温泉觀光公園足湯",
+      "onsen_zh_hans": "雄琴温泉",
+      "prefecture_zh_hans": "滋賀縣",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "09:00–18:00；公園年末年始休園，開放時間可能臨時調整。",
+      "notes_zh_hans": "雄琴温泉觀光協會確認免費；公園內設免費停車位，從JR雄琴温泉站步行約20分鐘。官方頁曾發佈臨時休業通知，出發當天請複核。",
+      "source_name": "雄琴温泉觀光協會",
+      "source_url": "https://www.ogotoonsen.com/spot/kanko-koen/",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "yuda-onsen-public-ashiyu-six",
+      "name_ja": "湯田温泉の足湯（6ヶ所）",
+      "name_zh_hans": "湯田温泉公共足湯（6處）",
+      "onsen_zh_hans": "湯田温泉",
+      "prefecture_zh_hans": "山口縣",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "觀光案內所前09:00–22:00；湯之香通、湯之町通、井上公園、湯田温泉站前10:00–22:00；湯田温泉こんこんパーク10:00–21:00（週二休館）。",
+      "notes_zh_hans": "山口市觀光資料確認6處均可免費使用：湯田温泉觀光案內所前、湯の香通り、湯の町通り、湯田温泉こんこんパーク、井上公園、湯田温泉站前。各處時段不同，こんこんパーク按場館休館日關閉。",
+      "source_name": "山口市觀光信息",
+      "source_url": "https://yamaguchi-city.jp/details/af_ashiyu.html",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "tamatsukuri-onsen-public-ashiyu-three",
+      "name_ja": "玉造温泉街の足湯（3ヶ所）",
+      "name_zh_hans": "玉造温泉街足湯（3處）",
+      "onsen_zh_hans": "玉造温泉",
+      "prefecture_zh_hans": "島根縣",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "官方旅遊頁未列分處開放時間。",
+      "notes_zh_hans": "島根縣觀光資料確認温泉街有3處免費足湯，但未列出每處名稱和開放時間；本條按區域彙總，不推測單個設施信息。",
+      "source_name": "島根縣觀光導航",
+      "source_url": "https://www.kankou-shimane.com/destination/20241",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "obama-hotto-futto-105",
+      "name_ja": "小浜温泉足湯 ほっとふっと105",
+      "name_zh_hans": "小濱温泉足湯 Hottomatto 105",
+      "onsen_zh_hans": "小濱温泉",
+      "prefecture_zh_hans": "長崎縣",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "4–10月10:00–19:00；11–3月10:00–18:00。每月第3個週三、1月4–5日休息；惡劣天氣或源泉清掃時也可能關閉。",
+      "notes_zh_hans": "長崎縣觀光資料確認免費。足湯全長105米，另有步行足湯和寵物足湯；相鄰蒸釜是另行使用的設施，不能據此推斷其他體驗也免費。",
+      "source_name": "長崎旅網（長崎縣觀光資料）",
+      "source_url": "https://www.nagasaki-tabinet.com/guide/50084",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "miyahama-benimansaku-entrance-ashiyu",
+      "name_ja": "宮浜べにまんさくの湯 入口足湯",
+      "name_zh_hans": "宮濱紅萬作之湯入口足湯",
+      "onsen_zh_hans": "宮濱温泉",
+      "prefecture_zh_hans": "廣島縣",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "足湯開放時段未單獨列出。",
+      "notes_zh_hans": "廣島官方旅遊指南確認入口足湯免費。10:00–22:00等營業時間是收費全身浴設施的信息，不作為足湯時段；到訪前查看現場公告。",
+      "source_name": "Dive! Hiroshima（廣島官方旅遊指南）",
+      "source_url": "https://dive-hiroshima.com/en/explore/284/",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "yufuin-hinoshin-footbath",
+      "name_ja": "日乃新 足湯",
+      "name_zh_hans": "日乃新足湯",
+      "onsen_zh_hans": "由布院温泉",
+      "prefecture_zh_hans": "大分縣",
+      "type": "footbath",
+      "free_confirmed": true,
+      "hours_zh_hans": "09:00–17:00；元旦休息。",
+      "notes_zh_hans": "日乃新官方確認任何人均可免費使用，設有屋頂，位置靠近由布院站。官方同頁列有手湯，但沒有單獨説明手湯費用或開放時間，因此手湯未列作已確認免費項目。",
+      "source_name": "日乃新官方",
+      "source_url": "https://www.yufuin-hinoshin.co.jp/shop/bath/",
+      "verified_on": "2026-12-21"
+    }
+  ],
+  "not_currently_available": [
+    {
+      "id": "yufuin-station-platform",
+      "name_ja": "由布院駅ホーム足湯",
+      "name_zh_hans": "由布院站月台足湯",
+      "onsen_zh_hans": "由布院温泉",
+      "prefecture_zh_hans": "大分縣",
+      "type": "footbath",
+      "free_confirmed": false,
+      "status": "closed-for-maintenance",
+      "hours_zh_hans": "自2026-03-14起因維修關閉；重新開放日期未定。",
+      "notes_zh_hans": "JR九州與由布院官方旅遊指南公告顯示，足湯自2026-03-14起暫停使用，直至維修完成。當前沒有確定的重開日期；費用狀態也未在維修公告中確認，因此不納入免費足湯列表。附近的日乃新足湯另行確認免費。",
+      "source_name": "JR九州／由布院官方旅遊指南",
+      "source_url": "https://yufuin.gr.jp/news/news-5897/",
+      "additional_source_urls": [
+        "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/03/11/20260306_yufuin_staion_constrction_work.pdf",
+        "https://yufuin.gr.jp/spot/spot-1179/"
+      ],
+      "verified_on": "2026-12-21"
+    }
+  ],
+  "not_confirmed_free": [
+    {
+      "id": "yufuin-hinoshin-handbath",
+      "name_ja": "日乃新 手湯",
+      "name_zh_hans": "日乃新手湯",
+      "status_zh_hans": "官方頁面列有手湯，但沒有單獨標明費用或開放時間；不列入已確認免費的足湯／手湯清單。",
+      "source_url": "https://www.yufuin-hinoshin.co.jp/shop/bath/",
+      "verified_on": "2026-12-21"
+    }
+  ]
+}

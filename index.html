@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f3ec" />
+    <meta name="description" content="日本 47 個都道府縣的温泉地圖鑑：用有來源的泉質、泉温、歷史、交通、日歸入浴和套票資料比較各地特色。" />
+    <title>日本温泉圖鑑｜從泉質到旅程，慢慢選一池好湯</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231e5048'/%3E%3Cpath d='M19 43c0-6 5-7 5-13m8 13c0-6 5-7 5-13m8 13c0-6 5-7 5-13' fill='none' stroke='%23f8eee1' stroke-linecap='round' stroke-width='4'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="日本温泉圖鑑首頁">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M11 31c0-6 5-7 5-13M21 31c0-6 5-7 5-13M31 31c0-6 5-7 5-13"/><path d="M8 36h28"/></svg></span>
+        <span><strong>日本温泉圖鑑</strong><small>JAPAN ONSEN ATLAS</small></span>
+      </a>
+      <nav class="top-nav" aria-label="主要導覽">
+        <a href="#guide">入浴指南</a>
+        <a href="#rankings">排行榜</a>
+        <a href="#public-baths">免費足湯</a>
+        <a href="#catalog">47 都道府縣</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> JAPAN ONSEN ATLAS · 47 PREFECTURES</p>
+          <h1>好湯不只一種。<br /><em>找到適合你的那一池。</em></h1>
+          <p class="hero-intro">從泉質、泉温與歷史，到日歸入浴、交通和當地文化。以同一把尺認識日本各地温泉；沒有資料，就清楚標明。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#catalog">開始探索 <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="#guide">第一次泡温泉？先看指南</a>
+          </div>
+          <div class="hero-note"><span aria-hidden="true">✳</span> 僅列有來源的代表温泉地，不假稱完整名錄，也不製作無根據的總分。</div>
+        </div>
+        <div class="hero-art" aria-label="山間温泉與蒸氣的插畫" role="img">
+          <svg viewBox="0 0 620 460" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5d8bb"/><stop offset="1" stop-color="#f6ead9"/></linearGradient>
+              <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#71a79a"/><stop offset="1" stop-color="#2d7167"/></linearGradient>
+            </defs>
+            <rect x="15" y="20" width="590" height="420" rx="34" fill="url(#sky)"/>
+            <circle cx="486" cy="102" r="42" fill="#e9a979" opacity=".85"/>
+            <path d="M16 286 142 116l103 143 118-174 240 201v154H16Z" fill="#dba989"/>
+            <path d="m17 307 139-137 111 129 92-93 126 147 120-104v168H17Z" fill="#bd8771" opacity=".83"/>
+            <path d="M15 326c89-42 174 16 265-16s205-3 325-35v165H15Z" fill="#6d8c79"/>
+            <path d="M67 355c54-43 122-50 202-29 67 18 141 13 261-15v106H67Z" fill="url(#water)"/>
+            <path d="M103 371c45-16 74-14 111-2m60 9c45-14 86-14 120-4m60-15c23-7 42-7 62-3" fill="none" stroke="#b4d2c1" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+            <path d="M174 302c-16-22 16-28 4-52m62 49c-17-22 16-29 4-54m250 30c-17-21 16-30 4-53" fill="none" stroke="#fff8ef" stroke-width="8" stroke-linecap="round" opacity=".82"/>
+            <path d="M25 356h72v40H25z" fill="#e7d1b2"/><path d="M35 340h52v17H35z" fill="#a65f49"/><path d="M42 328h10v12H42zm27-8h8v20h-8z" fill="#9b6754"/>
+            <g fill="#1e5048"><circle cx="133" cy="285" r="9"/><circle cx="125" cy="301" r="12"/><circle cx="145" cy="302" r="12"/><path d="M129 302h16l-2 23h-12Z"/></g>
+            <path d="M447 338c12-13 24-14 36-3m-11-10 11 10-13 7" fill="none" stroke="#f6ecdf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+            <rect x="372" y="36" width="190" height="42" rx="21" fill="#fffaf3" opacity=".94"/>
+            <text x="467" y="63" text-anchor="middle" font-family="sans-serif" font-size="13" letter-spacing="2" fill="#315f55">湯けむりの旅</text>
+          </svg>
+          <div class="art-caption"><span>47</span><span>都道府縣，<br />一場温泉之旅</span></div>
+        </div>
+      </section>
+
+      <section class="overview-strip" aria-label="資料原則">
+        <div><span class="strip-icon">01</span><span><strong>同一組比較維度</strong><small>從泉質到日歸費用</small></span></div>
+        <div><span class="strip-icon">02</span><span><strong>逐項保留來源</strong><small>設施規則不外推到整區</small></span></div>
+        <div><span class="strip-icon">03</span><span><strong>最多三地並排</strong><small>空缺標示，不虛構評分</small></span></div>
+      </section>
+
+      <section class="section guide-section" id="guide">
+        <div class="section-heading">
+          <div><p class="eyebrow">FIRST-TIME ONSEN GUIDE</p><h2>第一次泡，也能從容享受</h2></div>
+          <p>每間設施可能有自己的細則；先看入口與更衣處公告。以下是日本官方資料整理的通用做法。</p>
+        </div>
+        <div class="guide-layout">
+          <div class="guide-steps">
+            <article class="step-card"><span class="step-number">01</span><div><h3>入池前先洗淨、慢慢適應</h3><p>先淋浴洗身，再由手腳開始以温泉水衝身（かけ湯），逐步適應水温後再入池。不要在浴池裏洗身。</p></div></article>
+            <article class="step-card"><span class="step-number">02</span><div><h3>短泡開始，不舒服就停</h3><p>環境省建議視泉温調整：初次每次約 <strong>3–10 分鐘</strong>，適應後才可逐步延長至約 <strong>15–20 分鐘</strong>。這是參考範圍，不是必須達到的時間；頭暈、心悸或不適時，立即慢慢離池並請人協助。</p></div></article>
+            <article class="step-card"><span class="step-number">03</span><div><h3>進出浴池都別急</h3><p>泡前補充一杯水；泡後再補水、保暖和休息。避免酒後、飯前後立即入浴，太累或剛運動完也先休息。起身時扶穩、慢慢站起。</p></div></article>
+            <article class="step-card"><span class="step-number">04</span><div><h3>毛巾留在池外，長髮束起</h3><p>毛巾不要放進浴池或在池內擰乾；長髮先束好。一般大浴場不要拍照、大聲交談或穿泳衣入池；以現場告示為準。</p></div></article>
+          </div>
+          <aside class="safety-card">
+            <span class="safety-label">温泉安全小提醒</span>
+            <h3>水位沒有人人通用的「心臟線」公式。</h3>
+            <p>環境省資料特別建議心肺功能較弱者採半身浴或局部浴；高齡者、高血壓、心臟病或曾中風者避免 42°C 以上高温浴。先遵守場館公告與個人醫療指示，不必勉強全身浸泡。</p>
+            <div class="winter-note"><span aria-hidden="true">❄</span><p><strong>冬天的雪見露天風呂</strong><br />「雪見風呂」是看着雪景泡露天温泉，不是跳進雪地或冰水。室內外温差可能增加身體負擔；別在寒冷空氣中久待，頭暈或不舒服就慢慢離開。政府另有「41°C 以下、10 分鐘內」的冬季浴槽事故預防建議，主要針對一般浴槽安全，和温泉指南分開參考。</p></div>
+            <p class="safety-source">來源：<a href="https://www.env.go.jp/nature/onsen/docs/zentaiban.pdf" target="_blank" rel="noopener">環境省《安心・安全な温泉利用のいろは》</a> · <a href="https://www.gov-online.go.jp/article/202111/entry-9952.html" target="_blank" rel="noopener">日本政府冬季入浴安全提示</a></p>
+          </aside>
+        </div>
+        <div class="guide-bottom-grid">
+          <article class="culture-card"><span class="mini-label">HOW TO ENJOY</span><h3>內湯轉露天：看雪景，不比耐寒</h3><p>「內湯」是室內浴池，「露天風呂」是在户外的浴池；在下雪時邊泡邊賞雪，常稱「雪見露天風呂」。若想從內湯移到露天池，先按場館動線慢慢移動、不要長時間站在冷空氣中，也不用刻意做熱池與冰水的交替。這不是冷水浴挑戰。</p><a href="https://www.japan.travel/national-parks/zh-hant/plan-your-visit/guides-and-stories/unique-hot-spring-culture-towada-hachimantai-national-park/" target="_blank" rel="noopener">日本國家旅遊局：十和田八幡平温泉文化 ↗</a></article>
+          <article class="culture-card"><span class="mini-label">ONSEN / SENTO / BATHHOUSE</span><h3>温泉、錢湯、大浴場，不是同一件事</h3><p><strong>温泉</strong>指符合日本《温泉法》定義的泉水；<strong>錢湯</strong>是收費公共浴場，水不一定是温泉；<strong>大浴場</strong>是旅館或設施裏較大的共用浴室，也不一定使用温泉。三者可以重疊，但不能互相當作同義詞。</p><a href="https://www.env.go.jp/guide/info/ecojin/feature1/20260128.html" target="_blank" rel="noopener">環境省：温泉定義與温泉地 ↗</a> · <a href="https://www.1010.or.jp/guide/history/" target="_blank" rel="noopener">東京錢湯歷史 ↗</a></article>
+          <article class="culture-card milk-card"><span class="mini-label">AFTER THE BATH</span><h3>泡完喝牛奶，是錢湯文化留下的習慣</h3><p>玻璃瓶牛奶與日本錢湯的普及有關；這是泡澡後的飲食文化，不是温泉療效，也不是規定。想喝就當作旅途小點心，泡後也記得補充水分。</p><a href="https://www.japantimes.co.jp/news/2025/04/01/japan/society/japan-milk-bottles/" target="_blank" rel="noopener">Japan Times：瓶裝牛奶與錢湯文化 ↗</a></article>
+          <article class="culture-card tattoo-card"><span class="mini-label">CHECK BEFORE YOU GO</span><h3>有刺青？先問每一間設施</h3><p>各旅館與大浴場的刺青規定不同：有些不限制，有些按情況判斷，也有些提供貸切浴池或房內浴池。不要只看温泉區的一般介紹，出發前直接確認目標設施。</p><a href="https://www.mlit.go.jp/kankocho/ryokan/list_ja-6.html" target="_blank" rel="noopener">觀光廳旅館 Q&amp;A ↗</a></article>
+        </div>
+        <p class="health-note">健康資訊是一般安全提示，不代替個人醫療建議。若有病況、服藥或對特定泉質敏感，請查看設施張貼的禁忌症與注意事項，必要時先諮詢醫療人員。</p>
+      </section>
+
+      <section class="section ranking-section" id="rankings">
+        <div class="section-heading">
+          <div><p class="eyebrow">PUBLISHED SURVEYS</p><h2>有根據的排行榜，照原樣呈現</h2></div>
+          <p>不把不同調查硬湊成總分。以下是 Jalan 2025 温泉地再訪意願調查票數，並非官方水質評分。</p>
+        </div>
+        <div class="ranking-grid">
+          <article class="ranking-card"><span class="rank">01</span><div><small>再訪意願 · 2,301 票</small><h3>草津温泉</h3><span>群馬縣</span></div><a href="https://www.jalan.net/jalan/doc/etc/onsenranking/onsenranking_index.html" target="_blank" rel="noopener" aria-label="查看 Jalan 2025 排名來源">↗</a></article>
+          <article class="ranking-card"><span class="rank">02</span><div><small>再訪意願 · 2,269 票</small><h3>箱根温泉</h3><span>神奈川縣</span></div><a href="https://www.jalan.net/jalan/doc/etc/onsenranking/onsenranking_index.html" target="_blank" rel="noopener" aria-label="查看 Jalan 2025 排名來源">↗</a></article>
+          <article class="ranking-card"><span class="rank">03</span><div><small>再訪意願 · 1,728 票</small><h3>道後温泉</h3><span>愛媛縣</span></div><a href="https://www.jalan.net/jalan/doc/etc/onsenranking/onsenranking_index.html" target="_blank" rel="noopener" aria-label="查看 Jalan 2025 排名來源">↗</a></article>
+        </div>
+        <p class="ranking-method">調查：12,594 位旅客、332 個温泉地；該調查範圍不含東京與沖繩。只列調查實際公佈的票數與排名。<a href="https://jrc.jalan.net/wp-content/uploads/2024/12/report_HotSpringResortRanking2025.pdf" target="_blank" rel="noopener">閲讀 2025 年報告 PDF ↗</a></p>
+      </section>
+
+      <section class="section public-baths-section" id="public-baths">
+        <div class="section-heading">
+          <div><p class="eyebrow">PUBLIC FOOTBATHS · VERIFIED FREE</p><h2>把腳泡進温泉，也是一種旅行</h2></div>
+          <p>只列來源明確確認免費的具體足湯；不把鄰近全身浴池的票價或營業時間套用到足湯。</p>
+        </div>
+        <aside id="station-closure" class="station-closure" role="status" aria-live="polite"></aside>
+        <p id="public-bath-status" class="public-bath-status" role="status">正在讀取已核實的免費足湯資料…</p>
+        <div id="public-baths-grid" class="public-baths-grid" aria-live="polite"></div>
+        <figure class="bath-photo">
+          <img src="./assets/shuzenji-ashiyu-unsplash.jpg" alt="修善寺桂川沿岸的户外足湯與木質座椅" loading="lazy" />
+          <figcaption>修善寺桂川沿岸足湯實景，攝影：<a href="https://unsplash.com/photos/traditional-japanese-outdoor-foot-bath-with-wooden-seating-T_jCSMqj4ZA" target="_blank" rel="noopener">Loris Boulinguez</a> / Unsplash。此照片僅代表修善寺，不是由布院站足湯。</figcaption>
+        </figure>
+        <p class="public-bath-note">開放時段、臨時關閉與設施規則可能變動；個別官方資料未列足湯時段時，會明確標註，出發前請查看官方公告。</p>
+      </section>
+
+      <section class="catalog-section" id="catalog">
+        <div class="catalog-heading">
+          <div><p class="eyebrow">EXPLORE BY PREFECTURE</p><h2>從地圖的哪一角開始？</h2><p>挑一個縣，或搜尋你已經聽過的温泉地。</p></div>
+          <div class="catalog-stat"><strong id="area-count">—</strong><span>個代表温泉地<br />來自 <b id="prefecture-count">—</b> 個縣</span></div>
+        </div>
+        <div class="filter-panel">
+          <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">搜尋温泉地</span><input id="search-input" type="search" placeholder="搜尋温泉名、城市或特色…" autocomplete="off" /></label>
+          <label class="select-wrap"><span class="sr-only">按地區篩選</span><select id="region-filter"><option value="">全部地區</option></select></label>
+          <label class="select-wrap"><span class="sr-only">按都道府縣篩選</span><select id="prefecture-filter"><option value="">全部 47 縣</option></select></label>
+          <label class="rank-filter"><input id="ranked-filter" type="checkbox" /><span>只看有已公佈排名的温泉</span></label>
+        </div>
+        <div class="prefecture-browser"><div class="browser-title"><span>按都道府縣瀏覽</span><span id="catalog-status" role="status">正在載入目錄…</span></div><div id="prefecture-groups" class="prefecture-groups"></div></div>
+        <div class="results-heading"><h3 id="results-title">全部代表温泉地</h3><button id="clear-filters" class="text-button" type="button">清除篩選</button></div>
+        <div id="area-grid" class="area-grid" aria-live="polite"></div>
+        <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">湯</span><h3>沒有找到符合的温泉</h3><p>試着換個關鍵字，或回到全部都道府縣。</p></div>
+      </section>
+    </main>
+
+    <aside id="compare-tray" class="compare-tray" hidden aria-live="polite"><div><strong><span id="compare-count">0</span> / 3</strong><span>已選擇並排比較</span></div><div class="tray-actions"><button id="clear-compare" class="button button-quiet" type="button">清除</button><button id="open-compare" class="button button-primary" type="button" disabled>開始比較</button></div></aside>
+    <dialog id="compare-dialog" class="compare-dialog" aria-labelledby="compare-title"><div class="dialog-head"><div><p class="eyebrow">SIDE-BY-SIDE COMPARISON</p><h2 id="compare-title">同一把尺，並排看差異</h2><p>資料缺漏會明確標示；排名只保留原調查來源，不另算綜合分。</p></div><button id="close-dialog" class="icon-button" type="button" aria-label="關閉比較視窗">×</button></div><div id="comparison-table-wrap" class="comparison-table-wrap"></div></dialog>
+    <footer class="site-footer"><div class="footer-brand"><strong>日本温泉圖鑑</strong><span>一池一地，慢慢認識。</span></div><div class="footer-links"><a href="#guide">入浴指南</a><a href="#rankings">排行榜來源</a><a href="#catalog">温泉目錄</a></div><p>資料以具名温泉地、設施和來源為單位整理。票價、營業時間、刺青規則和通票可能變動，出發前請查看連結中的最新公告。</p></footer>
+  </body>
+</html>

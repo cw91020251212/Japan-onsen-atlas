@@ -1,0 +1,8 @@
+{
+  "name": "japan-onsen-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A source-backed atlas of representative hot spring areas in Japan's 47 prefectures.",
+  "scripts": {"test": "node --test"}
+}
